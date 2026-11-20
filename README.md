@@ -1,6 +1,6 @@
 # Gizilens Backend API Documentation
 
-Selamat datang di repositori Backend Gizilens. Backend ini dibangun menggunakan framework **Laravel** dan berfungsi sebagai pusat data dan logika bisnis untuk aplikasi mobile Gizilens. Sistem ini menangani autentikasi pengguna, manajemen rekam medis/pertumbuhan anak, pencatatan asupan gizi harian (Food Logs), serta manajemen profil ibu dan anak.
+Selamat datang di repositori Backend Gizilens. Backend ini dibangun menggunakan framework **Laravel** dan berfungsi sebagai pusat data dan logika bisnis untuk aplikasi mobile Gizilens. Sistem ini menangani autentikasi pengguna, manajemen rekam medis/pertumbuhan anak, pencatatan asupan gizi harian (Food Logs), rekapan gizi ibu dan anak, serta manajemen profil ibu dan anak.
 
 ---
 
