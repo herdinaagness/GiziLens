@@ -52,6 +52,7 @@ Route::middleware('auth:sanctum')->group(function () {
 
     Route::get('/growth-records', [GrowthController::class, 'index']);
     Route::post('/growth-records', [GrowthController::class, 'store']);
+
     
     Route::get('/weekly-tips', [WeeklyTipsController::class, 'index']);
 });
